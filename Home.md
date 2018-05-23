@@ -1,0 +1,1 @@
+Welcome to the eos-assemblyscript-api wiki!
